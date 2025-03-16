@@ -2,6 +2,9 @@ import globals from 'globals'
 import pluginJs from '@eslint/js'
 import eslintPluginTypeScript from '@typescript-eslint/eslint-plugin'
 import eslintParserTypeScript from '@typescript-eslint/parser'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 /** @type {import("eslint").Linter.FlatConfig[]} */
 export default [
@@ -32,4 +35,4 @@ export default [
       ],
     },
   },
-]
+];
